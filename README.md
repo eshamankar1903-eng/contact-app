@@ -1,12 +1,21 @@
-# React + Vite
+# 📱 Contact Management Application
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple web-based contact manager that lets users add, edit, and delete contact details. Built to practice component-based UI design, form handling, and basic CRUD operations.
 
-Currently, two official plugins are available:
+## 🧩 Features
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+- Add new contacts with name, email, and phone number
+- Edit existing contact details
+- Delete contacts from the list
+- Search/filter contacts by name
+- Responsive layout for desktop and mobile
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠️ Built With
+
+- Vite (project scaffolding)
+- Tailwind CSS (styling)
+- Firebase (data storage)
+- Formik + Yup (form handling and validation)
+
